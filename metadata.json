@@ -1,0 +1,6 @@
+{
+  "name": "Apex Alpine",
+  "description": "A realistic 3D alpine highway car racing game with detailed sports cars, dynamic traffic, mountain scenery, procedural audio, coins, and a live speedometer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
