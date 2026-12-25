@@ -222,7 +222,7 @@ export function GameHUD({
         </div>
       </div>
 
-      {/* Bottom Row: Steering Wheel / Arrow Pads + Pedals + Speedometer */}
+      <div className="mobile-controls-safe flex items-end justify-between gap-3">
       <div className="flex items-end justify-between gap-3">
         {/* Left side: Either Steering Wheel / Arrows OR Desktop key guide */}
         {showTouchControls ? (
